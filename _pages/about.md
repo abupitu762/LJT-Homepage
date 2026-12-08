@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year Ph.D. candidate at the [HKUST NLP Group](https://github.com/Vicent0205), Hong Kong University of Science and Technology (HKUST), pursuing a Ph.D. in Computer Science (2024 - Present) under the supervision of Professor Junxian He. I completed my B.Eng. (2020 - 2024) at Shanghai Jiao Tong University (SJTU), graduating in June 2024. My research focuses on natural language processing and machine learning.
+I am a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology (HKUST), pursuing a Ph.D. in Computer Science (2024 - Present) under the supervision of Professor Junxian He. I completed my B.Eng. (2020 - 2024) at Shanghai Jiao Tong University (SJTU), graduating in June 2024. My research focuses on natural language processing and machine learning.
 
 Research Interests
 ======
